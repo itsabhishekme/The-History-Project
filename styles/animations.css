@@ -1,0 +1,495 @@
+/* =========================================================
+   The History Project
+   animations.css
+   A Soulful Chronicles Production
+========================================================= */
+
+/* ===========================
+   Fade In
+=========================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease-in-out forwards;
+}
+
+/* ===========================
+   Fade Up
+=========================== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.8s ease-out forwards;
+}
+
+/* ===========================
+   Fade Down
+=========================== */
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-down {
+  animation: fadeDown 0.8s ease-out forwards;
+}
+
+/* ===========================
+   Fade Left
+=========================== */
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.fade-left {
+  animation: fadeLeft 0.8s ease forwards;
+}
+
+/* ===========================
+   Fade Right
+=========================== */
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.fade-right {
+  animation: fadeRight 0.8s ease forwards;
+}
+
+/* ===========================
+   Zoom In
+=========================== */
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.zoom-in {
+  animation: zoomIn 0.7s ease forwards;
+}
+
+/* ===========================
+   Zoom Out
+=========================== */
+
+@keyframes zoomOut {
+  from {
+    opacity: 0;
+    transform: scale(1.2);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.zoom-out {
+  animation: zoomOut 0.8s ease forwards;
+}
+
+/* ===========================
+   Rotate
+=========================== */
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate {
+  animation: rotate 10s linear infinite;
+}
+
+/* ===========================
+   Floating
+=========================== */
+
+@keyframes floating {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.float {
+  animation: floating 4s ease-in-out infinite;
+}
+
+/* ===========================
+   Pulse
+=========================== */
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.06);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+/* ===========================
+   Glow
+=========================== */
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+  }
+
+  50% {
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.5);
+  }
+
+  100% {
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+  }
+}
+
+.glow {
+  animation: glow 2.5s infinite ease-in-out;
+}
+
+/* ===========================
+   Shine
+=========================== */
+
+@keyframes shine {
+  0% {
+    background-position: -200%;
+  }
+
+  100% {
+    background-position: 200%;
+  }
+}
+
+.shine {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  background-size: 200%;
+  animation: shine 2s linear infinite;
+}
+
+/* ===========================
+   Skeleton Loading
+=========================== */
+
+@keyframes skeleton {
+  0% {
+    background-position: -200px 0;
+  }
+
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #222 25%,
+    #333 50%,
+    #222 75%
+  );
+  background-size: 200px 100%;
+  animation: skeleton 1.5s infinite linear;
+}
+
+/* ===========================
+   Marquee
+=========================== */
+
+@keyframes marquee {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.marquee {
+  white-space: nowrap;
+  animation: marquee 20s linear infinite;
+}
+
+/* ===========================
+   Blur In
+=========================== */
+
+@keyframes blurIn {
+  from {
+    filter: blur(20px);
+    opacity: 0;
+  }
+
+  to {
+    filter: blur(0);
+    opacity: 1;
+  }
+}
+
+.blur-in {
+  animation: blurIn 0.9s ease forwards;
+}
+
+/* ===========================
+   Flip
+=========================== */
+
+@keyframes flip {
+  from {
+    transform: rotateY(90deg);
+    opacity: 0;
+  }
+
+  to {
+    transform: rotateY(0);
+    opacity: 1;
+  }
+}
+
+.flip {
+  animation: flip 0.9s ease;
+  transform-style: preserve-3d;
+}
+
+/* ===========================
+   Bounce
+=========================== */
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  30% {
+    transform: translateY(-15px);
+  }
+
+  60% {
+    transform: translateY(6px);
+  }
+}
+
+.bounce {
+  animation: bounce 1.2s infinite;
+}
+
+/* ===========================
+   Ripple
+=========================== */
+
+@keyframes ripple {
+  from {
+    transform: scale(0);
+    opacity: 0.8;
+  }
+
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+.ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 2px solid currentColor;
+  animation: ripple 1.5s infinite;
+}
+
+/* ===========================
+   Scale Hover
+=========================== */
+
+.scale-hover {
+  transition: transform 0.35s ease;
+}
+
+.scale-hover:hover {
+  transform: scale(1.05);
+}
+
+/* ===========================
+   Lift Hover
+=========================== */
+
+.lift-hover {
+  transition: all 0.35s ease;
+}
+
+.lift-hover:hover {
+  transform: translateY(-8px);
+}
+
+/* ===========================
+   Rotate Hover
+=========================== */
+
+.rotate-hover {
+  transition: transform 0.4s ease;
+}
+
+.rotate-hover:hover {
+  transform: rotate(3deg);
+}
+
+/* ===========================
+   Image Hover
+=========================== */
+
+.image-hover {
+  overflow: hidden;
+}
+
+.image-hover img {
+  transition: transform 0.6s ease;
+}
+
+.image-hover:hover img {
+  transform: scale(1.1);
+}
+
+/* ===========================
+   Documentary Card
+=========================== */
+
+.documentary-card {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.documentary-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* ===========================
+   Timeline Dot
+=========================== */
+
+.timeline-dot {
+  animation: pulse 2s infinite;
+}
+
+/* ===========================
+   Page Transition
+=========================== */
+
+.page-transition {
+  animation: fadeIn 0.6s ease;
+}
+
+/* ===========================
+   Smooth Scroll
+=========================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===========================
+   Reduce Motion
+=========================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
